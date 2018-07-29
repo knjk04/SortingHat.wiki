@@ -12,4 +12,4 @@ The naming convention behind the releases follows spell names in alphabetical or
 
 ### Why is org used for the README? What's wrong with .MD READMEs?
 
-Nothing. Org is just really nice to use. Things like making tables is a doddle since Org is just markdown. You don't need to use Emacs, either, but it is a lot nicer to edit with. Since Org mode is excellent and Karan (the owner and maintainer of the repo) uses Emacs, it was actually easier to use Org since he would be editing the README in Emacs, anyway. Nevertheless, if you would like to actively contribute to the repo and have a compelling reason or reasons why .MD files you should be used instead, submit a new issue and we will happily look into .MD again :)
+Update: we will be changing it to a regular .MD README (mistake earlier on: they're both markdown)
