@@ -5,4 +5,4 @@ Either…
 * Download the APK 
 * Download the source code files and build the project using Android Studio
 
-Both are available from the releases section
+Both are available from the [releases](https://github.com/knjk04/SortingHat/releases) section
