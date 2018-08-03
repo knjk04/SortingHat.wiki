@@ -9,7 +9,3 @@ No, you don't if you don't want to. We only ask for your name so we can display 
 ### What's with the spell names for releases?
  
 The naming convention behind the releases follows spell names in alphabetical order (for v1 releases, spells beginning with the letter 'A' will be used, v2 releases will start with 'B' and so on). Wizarding sweets (like Acid Pops), common room entrance passwords and the headmaster's office passwords were also considered, but there simply aren't enough of them mentioned in canon to go with them.
-
-### Why is org used for the README? What's wrong with .MD READMEs?
-
-Update: we will be changing it to a regular .MD README (mistake earlier on: they're both markdown)
