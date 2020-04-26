@@ -4,7 +4,7 @@ We have a template just for that! If you head to the issues section and click on
 
 ### On the title screen, I'm asked to give my full name. Do I have to give my real name?
 
-No, you don't if you don't want to. We only ask for your name so we can display it back to you like how the Sorting Hat in the books calls out a person's name in reverse order. If you want to use a different name, that's totally fine with us, and, in fact, we would never even know what name you supplied since it isn't stored anywhere and will only last for the duration of the running on the app.
+No, you don't if you don't want to. We only ask for your name so we can display it back to you like how the Sorting Hat in the books calls out a person's name in reverse order. If you want to use a different name, that's totally fine with us, and, in fact, we would never even know what name you supplied since it isn't stored anywhere and will only last for the duration of the running of the app.
 
 ### What's with the spell names for releases?
  
